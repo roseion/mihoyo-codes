@@ -658,6 +658,16 @@ const SEED_CODES = {
       source: '多源交叉核验一致：① 好游快爆 APP（2026-10-28 新浪微博）；② smzdm 多篇（a956wkre / ad7mg8xx / az8ogz0r 均列 EXENORESPONSE，截止 11/01 23:59）；③ 微信创作者「鉴定师频道」1.5 前瞻总结；④ B站「喵酱坠入星海」。注：个别单源微信曾误写为 EXENORESPONES（多一字母 S），经 3 独立源校正为 EXENORESPONSE。命中 10/28 前瞻日 + 明确 expires + ≥3 独立源一致 → 高置信。国服/国际服通用同码。',
       reliable: true,
     },
+    {
+      code: 'LETTERSTOYOU',
+      reward: '浮冰影券×2 + 环石×60（猫头音!!!! 幸运赠礼）',
+      published: '2026-11-01',
+      publishedAt: '2026-11-01T21:24:32+08:00',
+      location: '国服',
+      expires: '2026-11-11 23:59:59',
+      source: '高置信·国服活动码，≥4 独立源一致：① 17173 新闻（news.17173.com 10/21「来自猫头音!!!!的幸运赠礼」明列 LETTERSTOYOU + 有效期至11月11日23:59 UTC+8，来源公众号）；② 微信创作者号 Mzk0ODY4ODk0MA== / MzkwOTcyMDI5OQ== / MzYzOTkyN3kyMQ== 多篇同列（浮冰影券×2 + 环石×60，11/11 23:59）；③ TapTap 轩儿Zero 1.5 笔记列 LETTERSTOYOU 为猫头音赠礼。命中猫头音演出活动日 + 明确 expires + 国服专属（国际服码不通用）→ 高置信。注：异环 1.5 三码（INVALIDNUMBER/HIOLDFRIEND/EXENORESPONSE）今日 11/01 23:59 到期，本码为下半版本新增活动码，窗口至 11/11。',
+      reliable: true,
+    },
   ],
 };
 
