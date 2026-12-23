@@ -644,6 +644,16 @@ const SEED_CODES = {
       source: '高置信·前瞻码，≥5 独立源逐字一致（MECHREADY）：① 微信「MzY5ODA0NjA5Mw」4.0 前瞻总结；② 微信「Mzk0NzY0MzY4NQ」4.0 前瞻重点；③ 微信「Mzk2NDE0NzE2Mg」（有效期至 2026/12/14 00:00）；④ 微信「漂泊者酒馆」；⑤ 微信「鸣潮万事通」（官方前瞻图明列 MECHREADY 星声×100 + 特级调谐器×20 + 高级密音筒×5，有效期至 2026/12/14 00:00）；⑥ 微信「漂泊者之家」。命中 12/11 前瞻日 + 明确 expires → 高置信。',
       reliable: true,
     },
+    {
+      code: 'ABBYANDAPPLE',
+      reward: '「苹果时刻」Apple 定制专属头像（《鸣潮》× iPhone 18 Pro 系列活动定制头像，无需购买苹果产品，游戏内输入兑换码免费领取）',
+      published: '2026-12-22',
+      publishedAt: '2026-12-22 04:00（鸣潮 4.0「归于暮乡的旧痂」版本上线 + × iPhone 18 Pro 联动系列活动定制头像开放领取）',
+      location: '《鸣潮》游戏内【设置】→【其他设置】→【兑换码】（联觉等级≥2级）；官方微信公众号「鸣潮」/ 官方 B站动态同步公布',
+      expires: '2027-02-02 04:00:00',
+      source: '高置信·国服限时联动码，≥5 独立源交叉核验一致：① 鸣潮官方微信公众号「鸣潮」12/22 活动长图明载「CDK兑换码：ABBYANDAPPLE，CDK有效时间：2026年12月22日 04:00——2027年2月2日 04:00」；② 鸣潮官方 B站动态 bilibili.com/opus/1284611835555741719（12/22，明示输入兑换码 ABBYANDAPPLE 免费领取定制头像）；③ 微信「鸣潮万事通」12/22 转载同官方图并确认有效期；④ wuwawiki.com/codes（12/23 官方账号核验，列为国服唯一在期码并附官方 B站源链接）；⑤ 游侠手游 m.ali213.net/news/gl2612/1845541.html（12/23 11:29 更新，确认苹果联动兑换码 ABBYANDAPPLE）；⑥ 3DM 手游 shouyou.3dmgame.com/gl/647082.html（12/22 17:15，「苹果时刻」头像特别兑换码）。命中 12/22 4.0 上线 × iPhone 18 Pro 联动活动日 + 官方明确 expires + 国服官方渠道 → 高置信。注：3DM 标题误拼为 ABYANDAPPLE，正文及全部其余源一致为 ABBYANDAPPLE，以官方正文为准。',
+      reliable: true,
+    },
   ],
   endfield: [
 {
