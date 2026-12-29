@@ -686,6 +686,16 @@ const SEED_CODES = {
       source: '官方 endfield.gg 公告《Steam Wishlist Milestone Reached: 300,000 and Counting!》(Updated Oct 7, 2026) 明载兑换码 ENDFIELDSTEAM 及「Asia Server: Oct. 6, 2026 at 19:30 – Nov. 25, 2026 at 23:59 (UTC+8)」；巴哈姆特 home.gamer.com.tw 转载官方《明日方舟：终末地》「丹青渡」版本前瞻特别节目情报，同样列出该码与 Asia 伺服器 2026/10/6 19:30~2026/11/25 23:59 (UTC+8)；LootBar 明确「1.6 前瞻特别直播于 2026 年 10 月 6 日 19:30 (UTC+8) 播出」，命中已知前瞻日；earlygg、topuplive、43u 三源独立一致确认码与奖励。共 6 源交叉核验，UTC+8 为北京时间（国服时区）。注：此前电玩帮曾提示「锁国区」，经核系指 Steam 商店国区买不到游戏本体，非兑换码锁区，官方原文为「All Endministrators can now unlock」全服可兑。',
       reliable: true,
     },
+    {
+      code: 'ENDFIELDV2',
+      reward: '折金票×107000 + 贴纸「一周年纪念透卡」',
+      published: '2026-12-29',
+      publishedAt: '2026-12-29 19:30（明日方舟：终末地 周年庆典 & 2.0「苍白的终结者」前瞻特别节目直播中公布）',
+      location: '《明日方舟：终末地》游戏内【设置】→【平台与账户】→【兑换码】；官方 12/29 19:30 周年庆典 & 2.0 前瞻特别节目（B站/抖音/微博/小红书/快手/TapTap/微信视频号同步直播）',
+      expires: '2027-01-07 06:00:00',
+      source: '高置信·国服/全球同码周年前瞻限时码，≥3 独立源一致：① 官方 12/29 19:30「周年庆典 & 2.0 前瞻特别节目」直播画面（微信视频号直播转录及微信创作者前瞻长图截图均明载「兑换码 ENDFIELDV2」「折金票×107000 + 贴纸·一周年纪念透卡」「使用兑换码 endfieldvtwo 即可在游戏内领取」）；② GachaFans《Arknights: Endfield 2.0: The Pallid's End》专文及 Endfield Codes 页（明确 ENDFIELDV2 已可用，奖励 107,000 T-Creds + 1st Anniversary Transparent Card，Expires: until January 7 at 01:00 UTC+3 = 2027-01-07 06:00 UTC+8，即 2.0 版本更新维护开始前兑换，2.0 于 2027-01-07 上线）；③ 微信独立创作者 2.0 前瞻总结帖（同码同奖励 107000 折金票 + 一周年纪念透卡）。命中 12/29 周年庆 & 2.0 前瞻日 + 官方直播实锤 + 明确 expires → 高置信。',
+      reliable: true,
+    },
   ],
   yuhuan:   [
     {
