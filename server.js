@@ -274,6 +274,16 @@ const SEED_CODES = {
       source: '多源独立交叉核验一致：① smzdm post/awwm5ozp；② 微信「提瓦特万事通」12/4 20:43（含官方直播图有效期至 2026/12/7 12:00）；③ 微信「原神7.3前瞻300原石」号；④ 微信「大拿」前瞻汇总；⑤ 微信「7.3前瞻速报」号。五源三码逐字一致、有效期一致。命中 12/4 前瞻日 + 国服中文口令 + 明确 expires → 高置信。',
       reliable: true,
     },
+    {
+      code: 'HappyNewYear',
+      reward: '摩拉×20000 + 大英雄的经验×3 + 永冬的恩宠×1 + 早晨的秩序×1 + 霜寒浓汤×1 + 虹彩咏叹×1 + 能量补给餐×1',
+      published: '2026-12-28',
+      publishedAt: '2026-12-28（原神「来自雪国的新年祝福」元旦社媒活动）',
+      location: '《原神》游戏内【设置】→【账户】→【兑换码】；HoYoverse 官方 12/28「来自雪国的新年祝福 / New Year's Blessings from the Land of Snow」社媒活动',
+      expires: '2027-01-10 00:00:00',
+      source: '高置信·元旦官方限时码，≥6 独立源一致：① HoYoverse 官方 12/28 雪国新年祝福活动放出（Player.One 引 HoYoverse 公告明载「expires on January 10 at midnight UTC+8」；HoyoBuild 标注为 'New Year's Blessings from the Land of Snow' 社媒活动奖励码）；② 游侠网《原神元旦活动清单》列「新年兑换码 HappyNewYear，1月10日00:00前兑换」，与国服元旦档活动并列；③ GachaFans 核验 HappyNewYear 有效（6 人实测成功、0 失败、until January 10 at 00:00 UTC+8）；④ VGTimes 中文版列 HAPPYNEWYEAR（12/27 发布、1/10 到期、20000 摩拉 + 3 大英雄经验 + 5 料理道具）；⑤ LDShop 列 HappyNewYear（Valid until January 10, 2027 00:00 UTC+8）；⑥ 多个独立微信创作者帖明示国服游戏内兑换入口直接输入、1月10日凌晨失效。命中元旦官方活动日 + 明确 expires + ≥2 中文源确认国服游戏内可兑 → 高置信。注：Kaption 标 1/10 23:59、Gachafeed/GameNotif 标 1/9 均系时区换算差异，取官方 UTC+8 最早口径 2027-01-10 00:00:00。',
+      reliable: true,
+    },
   ],
   sr: [
     {
@@ -866,6 +876,16 @@ const SEED_CODES = {
       location: '《异环》游戏内右上角【…】→【兑换码】；官方微信公众号「异环」（NEVERNESS TO EVERNESS）/ 官方微信视频号「拾光切片｜星落之夜许个愿」12/24 20:00 公布',
       expires: '2027-01-31 23:59:00',
       source: '高置信·国服限时活动码，≥4 独立源一致：① 异环官方微信公众号（NEVERNESS TO EVERNESS）12/24「拾光切片｜星落之夜许个愿」图文明载「🎁暖冬速递🎁 兑换码：WINTERGIFTNTE，兑换内容：环石*30 + 方斯*50000 + 资深猎人攻略*3，有效期至：2027.1.31 23:59(UTC+8)」；② 官方微信视频号同名贴片（12/24 20:00）及 B站「江小荣」国服实机兑换成功截图（游戏内提示 WINTERGIFTNTE 兑换成功、邮件《异环》运营团队发放 30 环石 + 50000 方斯）；③ 微信「异环 圣诞最新兑换码！暖冬福利来啦！」独立创作者帖（同码、同奖励、截至 2027/01/31 23:59，并注明官方已修复初期无法兑换问题）；④ Mobalytics NTE Redemption Codes（Updated December 24, 2026）将 WINTERGIFTNTE 列为 Active，奖励 Annulith x 30；Fons x 50000。命中 12/24 圣诞「暖冬速递」活动日 + 官方明确 expires + 国服官源实测 → 高置信。',
+      reliable: true,
+    },
+    {
+      code: 'MIRTH',
+      reward: '环石×50 + 方斯×20000 + 资深猎人攻略×3',
+      published: '2027-01-01',
+      publishedAt: '2027-01-01 00:00（异环官方「海特洛之声丨岁启新程」元旦新程祝福）',
+      location: '《异环》游戏内右上角手机菜单 → 头像旁三点 →【兑换码】；异环官方微博/微信公众号 2027-01-01 00:00「海特洛之声丨岁启新程」新程祝福',
+      expires: '2027-01-31 00:00:00',
+      source: '高置信·国服元旦限时码，≥5 独立源一致：① 异环官方微博 @异环 2027-01-01 00:00 发布「海特洛之声丨岁启新程」，明载「新程祝福」兑换码 MIRTH、环石×50 + 方斯×20000 + 资深猎人攻略×3、有效期至 2027.1.31 0:00(UTC+8)；② 异环官方微信公众号同文推送；③ Prydwen《Neverness to Everness Codes》列 MIRTH（Added 31 Dec 2026，Expires 31 Jan 2027 00:00 UTC+8，Annulith×50 / Fons×20,000 / Senior Hunter Guide×3）；④ GachaFans《Neverness to Everness codes》（2027-01-01 核验）列 MIRTH 为 2 枚有效码之一，标注 Official Discord/Official X、10 名玩家实测成功、29 天后到期；⑤ 多个独立微信创作者帖与微信视频号实机录屏展示游戏内输入 MIRTH 兑换成功并收到邮件附件。命中 2027 元旦官方活动日 + 官方明确 expires + 国服官源 → 高置信。',
       reliable: true,
     },
   ],
